@@ -294,97 +294,99 @@ mipsel-rb-gcc950:1:mt:hidizsap80maxboot:Hidizs AP80 MAX - Boot:bootloader.ap80ma
 ####
 # Manuals
 m68k-gcc950,latex:1:st:iaudiox5manual:iAudio X5 - Manual:rockbox-manual.pdf:1778:tools/configure --target=iaudiox5 --type=n && make MAKEFLAGS= manual
-m68k-gcc950,latex:1:st:iaudiox5htmlmanual:iAudio X5 - HTML Manual:rockbox-manual.zip:0:tools/configure --target=iaudiox5 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+m68k-gcc950,latex:1:st:iaudiox5htmlmanual:iAudio X5 - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=iaudiox5 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 m68k-gcc950,latex:1:st:iaudiom3manual:iAudio M3 - Manual:rockbox-manual.pdf:1578:tools/configure --target=iaudiom3 --type=n && make MAKEFLAGS= manual
-m68k-gcc950,latex:1:st:iaudiom3htmlmanual:iAudio M3 - HTML Manual:rockbox-manual.zip:0:tools/configure --target=iaudiom3 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+m68k-gcc950,latex:1:st:iaudiom3htmlmanual:iAudio M3 - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=iaudiom3 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 m68k-gcc950,latex:1:st:iaudiom5manual:iAudio M5 - Manual:rockbox-manual.pdf:1735:tools/configure --target=iaudiom5 --type=n && make MAKEFLAGS= manual
-m68k-gcc950,latex:1:st:iaudiom5htmlmanual:iAudio M5 - HTML Manual:rockbox-manual.zip:0:tools/configure --target=iaudiom5 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+m68k-gcc950,latex:1:st:iaudiom5htmlmanual:iAudio M5 - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=iaudiom5 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 m68k-gcc950,latex:1:st:iriverh100manual:iriver H100/115 - Manual:rockbox-manual.pdf:1637:tools/configure --target=iriverh100 --type=n && make MAKEFLAGS= manual
-m68k-gcc950,latex:1:st:iriverh100htmlmanual:iriver H100/115 - HTML Manual:rockbox-manual.zip:0:tools/configure --target=iriverh100 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+m68k-gcc950,latex:1:st:iriverh100htmlmanual:iriver H100/115 - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=iriverh100 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 m68k-gcc950,latex:1:st:iriverh120manual:iriver H120 - Manual:rockbox-manual.pdf:1747:tools/configure --target=iriverh120 --type=n && make MAKEFLAGS= manual
-m68k-gcc950,latex:1:st:iriverh120htmlmanual:iriver H120 - HTML Manual:rockbox-manual.zip:0:tools/configure --target=iriverh120 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+m68k-gcc950,latex:1:st:iriverh120htmlmanual:iriver H120 - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=iriverh120 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 m68k-gcc950,latex:1:st:iriverh300manual:iriver H320/340 - Manual:rockbox-manual.pdf:1651:tools/configure --target=iriverh300 --type=n && make MAKEFLAGS= manual
-m68k-gcc950,latex:1:st:iriverh300htmlmanual:iriver H320/340 - HTML Manual:rockbox-manual.zip:0:tools/configure --target=iriverh300 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+m68k-gcc950,latex:1:st:iriverh300htmlmanual:iriver H320/340 - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=iriverh300 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 m68k-gcc950,latex:1:st:mpiohd300manual:MPIO HD300 - Manual:rockbox-manual.pdf:1681:tools/configure --target=mpiohd300 --type=n && make MAKEFLAGS= manual
-m68k-gcc950,latex:1:st:mpiohd300htmlmanual:MPIO HD300 - HTML Manual:rockbox-manual.zip:0:tools/configure --target=mpiohd300 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+m68k-gcc950,latex:1:st:mpiohd300htmlmanual:MPIO HD300 - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=mpiohd300 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:cowond2manual:Cowon D2 - Manual:rockbox-manual.pdf:1779:tools/configure --target=cowond2 --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:cowond2htmlmanual:Cowon D2 - HTML Manual:rockbox-manual.zip:0:tools/configure --target=cowond2 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:cowond2htmlmanual:Cowon D2 - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=cowond2 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:mt:creativezenmanual:Creative ZEN - Manual:rockbox-manual.pdf:1651:tools/configure --target=creativezen --type=n && make MAKEFLAGS= manual
+arm-eabi-gcc950,latex:1:mt:creativezenhtmlmanual:Creative ZEN - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=creativezen --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:ipod1g2gmanual:iPod 1G/2G - Manual:rockbox-manual.pdf:1504:tools/configure --target=ipod1g2g --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:ipod1g2ghtmlmanual:iPod 1G/2G - HTML Manual:rockbox-manual.zip:0:tools/configure --target=ipod1g2g --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:ipod1g2ghtmlmanual:iPod 1G/2G - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=ipod1g2g --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:ipod3gmanual:iPod 3G - Manual:rockbox-manual.pdf:1560:tools/configure --target=ipod3g --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:ipod3ghtmlmanual:iPod 3G - HTML Manual:rockbox-manual.zip:0:tools/configure --target=ipod3g --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:ipod3ghtmlmanual:iPod 3G - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=ipod3g --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:ipod4gmanual:iPod 4G - Manual:rockbox-manual.pdf:1857:tools/configure --target=ipod4g --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:ipod4ghtmlmanual:iPod 4G - HTML Manual:rockbox-manual.zip:0:tools/configure --target=ipod4g --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:ipod4ghtmlmanual:iPod 4G - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=ipod4g --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:ipodcolormanual:iPod Color - Manual:rockbox-manual.pdf:1720:tools/configure --target=ipodcolor --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:ipodcolorhtmlmanual:iPod Color - HTML Manual:rockbox-manual.zip:0:tools/configure --target=ipodcolor --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:ipodcolorhtmlmanual:iPod Color - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=ipodcolor --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:ipodvideomanual:iPod Video - Manual:rockbox-manual.pdf:1797:tools/configure --target=ipodvideo --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:ipodvideohtmlmanual:iPod Video - HTML Manual:rockbox-manual.zip:0:tools/configure --target=ipodvideo --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:ipodvideohtmlmanual:iPod Video - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=ipodvideo --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:ipod6gmanual:iPod 6G - Manual:rockbox-manual.pdf:1704:tools/configure --target=ipod6g --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:ipod6ghtmlmanual:iPod 6G - HTML Manual:rockbox-manual.zip:0:tools/configure --target=ipod6g --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:ipod6ghtmlmanual:iPod 6G - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=ipod6g --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:ipodmini1gmanual:iPod Mini 1G - Manual:rockbox-manual.pdf:1668:tools/configure --target=ipodmini1g --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:ipodmini1ghtmlmanual:iPod Mini 1G - HTML Manual:rockbox-manual.zip:0:tools/configure --target=ipodmini1g --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:ipodmini1ghtmlmanual:iPod Mini 1G - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=ipodmini1g --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:ipodmini2gmanual:iPod Mini 2G - Manual:rockbox-manual.pdf:1704:tools/configure --target=ipodmini2g --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:ipodmini2ghtmlmanual:iPod Mini 2G - HTML Manual:rockbox-manual.zip:0:tools/configure --target=ipodmini2g --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:ipodmini2ghtmlmanual:iPod Mini 2G - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=ipodmini2g --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:ipodnano1gmanual:iPod Nano 1G - Manual:rockbox-manual.pdf:1620:tools/configure --target=ipodnano1g --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:ipodnano1ghtmlmanual:iPod Nano 1G - HTML Manual:rockbox-manual.zip:0:tools/configure --target=ipodnano1g --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:ipodnano1ghtmlmanual:iPod Nano 1G - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=ipodnano1g --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:ipodnano2gmanual:iPod Nano 2G - Manual:rockbox-manual.pdf:1758:tools/configure --target=ipodnano2g --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:ipodnano2ghtmlmanual:iPod Nano 2G - HTML Manual:rockbox-manual.zip:0:tools/configure --target=ipodnano2g --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:ipodnano2ghtmlmanual:iPod Nano 2G - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=ipodnano2g --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:ipodnano3gmanual:iPod Nano 3G - Manual:rockbox-manual.pdf:1841:tools/configure --target=ipodnano3g --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:ipodnano3ghtmlmanual:iPod Nano 3G - HTML Manual:rockbox-manual.zip:0:tools/configure --target=ipodnano3g --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:ipodnano3ghtmlmanual:iPod Nano 3G - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=ipodnano3g --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:iriverh10manual:iriver H10 - Manual:rockbox-manual.pdf:1833:tools/configure --target=iriverh10 --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:iriverh10htmlmanual:iriver H10 - HTML Manual:rockbox-manual.zip:0:tools/configure --target=iriverh10 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:iriverh10htmlmanual:iriver H10 - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=iriverh10 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:iriverh10_5gbmanual:iriver H10 5GB - Manual:rockbox-manual.pdf:1663:tools/configure --target=iriverh10_5gb --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:iriverh10_5gbhtmlmanual:iriver H10 5GB - HTML Manual:rockbox-manual.zip:0:tools/configure --target=iriverh10_5gb --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:iriverh10_5gbhtmlmanual:iriver H10 5GB - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=iriverh10_5gb --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:mrobe100manual:Olympus M-Robe 100 - Manual:rockbox-manual.pdf:1634:tools/configure --target=mrobe100 --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:mrobe100htmlmanual:Olympus M-Robe 100 - HTML Manual:rockbox-manual.zip:0:tools/configure --target=mrobe100 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:mrobe100htmlmanual:Olympus M-Robe 100 - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=mrobe100 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:vibe500manual:Packard Bell Vibe 500 - Manual:rockbox-manual.pdf:1638:tools/configure --target=vibe500 --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:vibe500htmlmanual:Packard Bell 500 - HTML Manual:rockbox-manual.zip:0:tools/configure --target=vibe500 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:vibe500htmlmanual:Packard Bell 500 - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=vibe500 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:gogearsa9200manual:Philips GoGear SA9200 - Manual:rockbox-manual.pdf:1637:tools/configure --target=gogearsa9200 --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:gogearsa9200htmlmanual:Philips GoGear SA9200 - HTML Manual:rockbox-manual.zip:0:tools/configure --target=gogearsa9200 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:gogearsa9200htmlmanual:Philips GoGear SA9200 - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=gogearsa9200 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:samsungyh820manual:Samsung YH-820 - Manual:rockbox-manual.pdf:1641:tools/configure --target=samsungyh820 --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:samsungyh820htmlmanual:Samsung YH-820 - HTML Manual:rockbox-manual.zip:0:tools/configure --target=samsungyh820 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:samsungyh820htmlmanual:Samsung YH-820 - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=samsungyh820 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:samsungyh920manual:Samsung YH-920 - Manual:rockbox-manual.pdf:1587:tools/configure --target=samsungyh920 --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:samsungyh920htmlmanual:Samsung YH-920 - HTML Manual:rockbox-manual.zip:0:tools/configure --target=samsungyh920 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:samsungyh920htmlmanual:Samsung YH-920 - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=samsungyh920 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:samsungyh925manual:Samsung YH-925 - Manual:rockbox-manual.pdf:1870:tools/configure --target=samsungyh925 --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:samsungyh925htmlmanual:Samsung YH-925 - HTML Manual:rockbox-manual.zip:0:tools/configure --target=samsungyh925 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:samsungyh925htmlmanual:Samsung YH-925 - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=samsungyh925 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:gigabeatfxmanual:Toshiba Gigabeat F/X - Manual:rockbox-manual.pdf:1764:tools/configure --target=gigabeatfx --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:gigabeatfxhtmlmanual:Toshiba Gigabeat F/X - HTML Manual:rockbox-manual.zip:0:tools/configure --target=gigabeatfx --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:gigabeatfxhtmlmanual:Toshiba Gigabeat F/X - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=gigabeatfx --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:gigabeatsmanual:Toshiba Gigabeat S - Manual:rockbox-manual.pdf:1764:tools/configure --target=gigabeats --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:gigabeatshtmlmanual:Toshiba Gigabeat S - HTML Manual:rockbox-manual.zip:0:tools/configure --target=gigabeats --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:gigabeatshtmlmanual:Toshiba Gigabeat S - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=gigabeats --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:sansac200manual:SanDisk Sansa c200 - Manual:rockbox-manual.pdf:1759:tools/configure --target=sansac200 --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:sansac200htmlmanual:SanDisk Sansa c200 - HTML Manual:rockbox-manual.zip:0:tools/configure --target=sansac200 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:sansac200htmlmanual:SanDisk Sansa c200 - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=sansac200 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:sansac200v2manual:SanDisk Sansa c200v2 - Manual:rockbox-manual.pdf:1754:tools/configure --target=sansac200v2 --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:sansac200v2htmlmanual:SanDisk Sansa c200v2 - HTML Manual:rockbox-manual.zip:0:tools/configure --target=sansac200v2 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:sansac200v2htmlmanual:SanDisk Sansa c200v2 - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=sansac200v2 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:sansaclipmanual:SanDisk Sansa Clip - Manual:rockbox-manual.pdf:1801:tools/configure --target=sansaclip --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:sansacliphtmlmanual:SanDisk Sansa Clip - HTML Manual:rockbox-manual.zip:0:tools/configure --target=sansaclip --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:sansacliphtmlmanual:SanDisk Sansa Clip - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=sansaclip --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:sansaclipv2manual:SanDisk Sansa Clipv2 - Manual:rockbox-manual.pdf:1569:tools/configure --target=sansaclipv2 --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:sansaclipv2htmlmanual:SanDisk Sansa Clipv2 - HTML Manual:rockbox-manual.zip:0:tools/configure --target=sansaclipv2 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:sansaclipv2htmlmanual:SanDisk Sansa Clipv2 - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=sansaclipv2 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:sansaclipzipmanual:SanDisk Sansa Clip Zip - Manual:rockbox-manual.pdf:1695:tools/configure --target=sansaclipzip --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:sansaclipziphtmlmanual:SanDisk Sansa Clip Zip - HTML Manual:rockbox-manual.zip:0:tools/configure --target=sansaclipzip --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:sansaclipziphtmlmanual:SanDisk Sansa Clip Zip - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=sansaclipzip --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:sansaclipplusmanual:SanDisk Sansa Clip+ - Manual:rockbox-manual.pdf:1530:tools/configure --target=sansaclipplus --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:sansaclipplushtmlmanual:SanDisk Sansa Clip+ - HTML Manual:rockbox-manual.zip:0:tools/configure --target=sansaclipplus --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:sansaclipplushtmlmanual:SanDisk Sansa Clip+ - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=sansaclipplus --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:sansae200manual:SanDisk Sansa e200 - Manual:rockbox-manual.pdf:1719:tools/configure --target=sansae200 --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:sansae200htmlmanual:SanDisk Sansa e200 - HTML Manual:rockbox-manual.zip:0:tools/configure --target=sansae200 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:sansae200htmlmanual:SanDisk Sansa e200 - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=sansae200 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:sansae200v2manual:SanDisk Sansa e200v2 - Manual:rockbox-manual.pdf:1791:tools/configure --target=sansae200v2 --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:sansae200v2htmlmanual:SanDisk Sansa e200v2 - HTML Manual:rockbox-manual.zip:0:tools/configure --target=sansae200v2 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:sansae200v2htmlmanual:SanDisk Sansa e200v2 - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=sansae200v2 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:sansafuzemanual:SanDisk Sansa Fuze - Manual:rockbox-manual.pdf:1786:tools/configure --target=sansafuze --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:sansafuzehtmlmanual:SanDisk Sansa Fuze - HTML Manual:rockbox-manual.zip:0:tools/configure --target=sansafuze --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:sansafuzehtmlmanual:SanDisk Sansa Fuze - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=sansafuze --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:sansafuzev2manual:SanDisk Sansa Fuzev2 - Manual:rockbox-manual.pdf:1706:tools/configure --target=sansafuzev2 --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:sansafuzev2htmlmanual:SanDisk Sansa Fuzev2 - HTML Manual:rockbox-manual.zip:0:tools/configure --target=sansafuzev2 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:sansafuzev2htmlmanual:SanDisk Sansa Fuzev2 - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=sansafuzev2 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:sansafuzeplusmanual:SanDisk Sansa Fuze+ - Manual:rockbox-manual.pdf:1722:tools/configure --target=sansafuzeplus --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:st:sansafuzeplushtmlmanual:SanDisk Sansa Fuze+ - HTML Manual:rockbox-manual.zip:0:tools/configure --target=sansafuzeplus --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:sansafuzeplushtmlmanual:SanDisk Sansa Fuze+ - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=sansafuzeplus --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 mipsel-gcc950,latex:1:st:erosqnativemanual:AIGO EROS Q/K - Manual:rockbox-manual.pdf:1724:tools/configure --target=erosqnative --type=n && make MAKEFLAGS= manual
-mipsel-gcc950,latex:1:st:erosqnativehtmlmanual:AIGO EROS Q/K - HTML Manual:rockbox-manual.zip:0:tools/configure --target=erosqnative --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+mipsel-gcc950,latex:1:st:erosqnativehtmlmanual:AIGO EROS Q/K - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=erosqnative --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 mipsel-gcc950,latex:1:st:fiiom3kmanual:FiiO M3K - Manual:rockbox-manual.pdf:1753:tools/configure --target=fiiom3k --type=n && make MAKEFLAGS= manual
-mipsel-gcc950,latex:1:st:fiiom3khtmlmanual:FiiO M3K - HTML Manual:rockbox-manual.zip:0:tools/configure --target=fiiom3k --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+mipsel-gcc950,latex:1:st:fiiom3khtmlmanual:FiiO M3K - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=fiiom3k --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 mipsel-gcc950,latex:1:st:shanlingq1manual:Shanling Q1 - Manual:rockbox-manual.pdf:1689:tools/configure --target=shanlingq1 --type=n && make MAKEFLAGS= manual
-mipsel-gcc950,latex:1:st:shanlingq1htmlmanual:Shanling Q1 - HTML Manual:rockbox-manual.zip:0:tools/configure --target=shanlingq1 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+mipsel-gcc950,latex:1:st:shanlingq1htmlmanual:Shanling Q1 - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=shanlingq1 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 mipsel-gcc950,latex:1:st:xduoox3manual:xDuoo X3 - Manual:rockbox-manual.pdf:1633:tools/configure --target=xduoox3 --type=n && make MAKEFLAGS= manual
-mipsel-gcc950,latex:1:st:xduoox3htmlmanual:xDuoo X3 - HTML Manual:rockbox-manual.zip:0:tools/configure --target=xduoox3 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+mipsel-gcc950,latex:1:st:xduoox3htmlmanual:xDuoo X3 - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=xduoox3 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 mipsel-rb-gcc950,latex:1:st:agptekrockermanual:Agptek Rocker - Manual:rockbox-manual.pdf:1627:tools/configure --target=agptekrocker --type=n && make MAKEFLAGS= manual
-mipsel-rb-gcc950,latex:1:st:agptekrockerhtmlmanual:Agptek Rocker - HTML Manual:rockbox-manual.zip:0:tools/configure --target=agptekrocker --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+mipsel-rb-gcc950,latex:1:st:agptekrockerhtmlmanual:Agptek Rocker - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=agptekrocker --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 funkey-sdk,latex:1:st:rgnanomanual:Anbernic RG Nano - Manual :rockbox-manual.pdf:1657:tools/configure --target=rgnano --type=n && make MAKEFLAGS= manual
-funkey-sdk,latex:1:st:rgnanohtmlmanual:Anbernic RG Nano - HTML Manual :rockbox-manual.zip:0:tools/configure --target=rgnano --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+funkey-sdk,latex:1:st:rgnanohtmlmanual:Anbernic RG Nano - HTML Manual :rockbox-manual.zip:1600:tools/configure --target=rgnano --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 ####
 # CheckWPS builds
 sdl2:0:mt:iriverh120wps:iriver H120 - Checkwps:checkwps.iriverh120:229:tools/configure --target=iriverh120 --type=c && make
