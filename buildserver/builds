@@ -10,6 +10,7 @@
 #
 ####
 # Simulator targets
+sdl2:0:mt:erosnativesim:AIGO EROS Q/K (Native) - Simulator:rockboxui:50606:tools/configure --target=erosqnative --type=s && make
 sdl2:0:mt:iriverh120sim:iriver H120 - Simulator:rockboxui:40532:tools/configure --target=iriverh120 --type=s && make
 sdl2:0:mt:iriverh300sim:iriver H300 - Simulator:rockboxui:50884:tools/configure --target=iriverh300 --type=s && make
 sdl2:0:mt:ipodnano1gsim:iPod Nano 1G - Simulator:rockboxui:50172:tools/configure --target=ipodnano1g --type=s && make
