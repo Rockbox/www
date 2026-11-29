@@ -310,8 +310,8 @@ m68k-gcc950,latex:1:st:mpiohd300manual:MPIO HD300 - Manual:rockbox-manual.pdf:16
 m68k-gcc950,latex:1:st:mpiohd300htmlmanual:MPIO HD300 - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=mpiohd300 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:cowond2manual:Cowon D2 - Manual:rockbox-manual.pdf:1779:tools/configure --target=cowond2 --type=n && make MAKEFLAGS= manual
 arm-eabi-gcc950,latex:1:st:cowond2htmlmanual:Cowon D2 - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=cowond2 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
-arm-eabi-gcc950,latex:1:mt:creativezenmanual:Creative ZEN - Manual:rockbox-manual.pdf:1651:tools/configure --target=creativezen --type=n && make MAKEFLAGS= manual
-arm-eabi-gcc950,latex:1:mt:creativezenhtmlmanual:Creative ZEN - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=creativezen --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+arm-eabi-gcc950,latex:1:st:creativezenmanual:Creative ZEN - Manual:rockbox-manual.pdf:1651:tools/configure --target=creativezen --type=n && make MAKEFLAGS= manual
+arm-eabi-gcc950,latex:1:st:creativezenhtmlmanual:Creative ZEN - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=creativezen --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:ipod1g2gmanual:iPod 1G/2G - Manual:rockbox-manual.pdf:1504:tools/configure --target=ipod1g2g --type=n && make MAKEFLAGS= manual
 arm-eabi-gcc950,latex:1:st:ipod1g2ghtmlmanual:iPod 1G/2G - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=ipod1g2g --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 arm-eabi-gcc950,latex:1:st:ipod3gmanual:iPod 3G - Manual:rockbox-manual.pdf:1560:tools/configure --target=ipod3g --type=n && make MAKEFLAGS= manual
