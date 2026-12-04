@@ -55,6 +55,7 @@ Rockbox is a free replacement firmware for digital music players. It runs on a w
 <li><b>Hiby</b>: <a href="/wiki/HibyPort">R1</a>, <a href="/wiki/HibyPort">R3ProII</a></li>
 <li><b>Hidizs</b>: <a href="/wiki/HidizsPort">AP80 PRO MAX</a></li>
 <li><b>iBasso</b>: <a href="/wiki/IBassoDXPort">DX50</a>, <a href="/wiki/IBassoDXPort">DX90</a></li>
+<li><b>iriver</b>: E150
 <li><b>MPIO</b>: <a href="/wiki/MPIOHD200Port">HD200</a></li>
 <li><b>Olympus</b>: <a href="/wiki/OlympusMR500Info">M:Robe 500</a></li>
 <li><b>Samsung</b>: <a href="/wiki/SamsungYPR0">YP-R0</a>, <a href="/wiki/SamsungYPR1">YP-R1</a></li>
@@ -111,11 +112,11 @@ and <a href="/wiki/SonyNWA20">NW-A20</a> series.</li>
 <caption>Recent news</caption>
 <tr class='tabletop'><th>when</th><th>what</th></tr>
 
+<tr><td nowrap>2026-12-03</td><td>An "unstable" port to the iRiver E150 player is now available.</td></tr>
 <tr><td nowrap>2026-11-15</td><td>Our gerrit, cgit, and bug tracker instances are now login-only due to repeated DoSing by bots.</td></tr>
 <tr><td nowrap>2026-10-16</td><td>An experiental port to the Sony PSP is now available!</td></tr>
 <tr><td nowrap>2026-08-14</td><td>An "unstable" port to the <a href="/wiki/HidizsPort">Hidizs AP80 PRO MAX</a> is now available!</td></tr>
 <tr><td nowrap>2025-12-28</td><td>An "unstable" port to the <a href="/wiki/HibyPort">Hiby R1 and R3ProII</a> is now available!</td></tr>
-<tr><td nowrap>2025-10-23</td><td>An experimental port to the Nintendo 3DS is now available!</td></tr>
 
 </table>
 <small><a href="history.html">Older news</a>
