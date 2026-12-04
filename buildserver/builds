@@ -222,7 +222,7 @@ arm-eabi-gcc950:0:mt:sonynwze370boot:Sony NWZ-E370 - Boot:bootloader-nwze370.son
 arm-eabi-gcc950:0:mt:creativezenboot:Creative ZEN - Boot:bootloader-zen.creative:2934:tools/configure --target=creativezen --type=b && make
 arm-eabi-gcc950:0:mt:creativezenvboot:Creative ZEN V - Boot:bootloader-zenv.creative:2638:tools/configure --target=creativezenv --type=b && make
 arm-eabi-gcc950:0:mt:zenvisionboot:Creative Zen Vision - Boot:bootloader.zenvision:2294:tools/configure --target=zenvision --type=b && make
-arm-eabi-gcc950:0:mt:zenvisionm30gbboot:Creative Zen Vision M 30GB - Boot:bootloader.zenvisionm30:2313:tools/configure --target=zenvisionm30gb --type=b && make
+arm-eabi-gcc950:0:mt:zenvisionm30gbboot:Creative Zen Vision M 30GB - Boot:bootloader.zenvisionm:2313:tools/configure --target=zenvisionm30gb --type=b && make
 arm-eabi-gcc950:0:mt:zenvisionm60gbboot:Creative Zen Vision M 60GB - Boot:bootloader.zenvisionm60:2243:tools/configure --target=zenvisionm60gb --type=b && make
 arm-eabi-gcc950:0:mt:creativezenxfiboot:Creative ZEN X-Fi - Boot:bootloader-zenxfi.creative:2871:tools/configure --target=creativezenxfi --type=b && make
 arm-eabi-gcc950:0:mt:creativezenxfi2boot:Creative Zen X-Fi2 - Boot:bootloader-zenxfi2.creative:2791:tools/configure --target=creativezenxfi2 --type=b && make
