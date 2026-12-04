@@ -48,7 +48,7 @@ Rockbox is a free replacement firmware for digital music players. It runs on a w
 
 <ul>
 <li><b>Anbernic</b>: <a href="/wiki/AnbernicRGNanoPort">RG Nano</a></li>
-<li><b>Creative</b>: <a href="/wiki/CreativeZENPort">Zen</a> and <a href="/wiki/CreativeZENXFi2Port">Zen X-Fi 2</a></li>
+<li><b>Creative</b>: <a href="/wiki/CreativeZENPort">Zen</a>, Zen Vision M 30GB, and <a href="/wiki/CreativeZENXFi2Port">Zen X-Fi 2</a></li>
 <li><b>Cowon</b>: <a href="/wiki/CowonD2Info">D2</a></li>
 <li><b>HiFi E.T</b>: <a href="/wiki/HifietMAPort">MA9</a>, <a href="/wiki/HifietMAPort">MA8</a></li>
 <li><b>HiFiMAN</b>: <a href="/wiki/HifimanPort">HM-601</a>, <a href="/wiki/HifimanPort">HM-602</a>, <a href="/wiki/HifimanPort">HM-603</a>, <a href="/wiki/HifimanPort">HM-801</a></li>
@@ -80,7 +80,7 @@ and <a href="/wiki/SonyNWA20">NW-A20</a> series.</li>
 <p>Work has begun on porting Rockbox to these players, but much remains before they are usable:
 
 <ul>
-<li><b>Creative</b>: Zen V, Zen Vision, and Zen Vision M series</li>
+<li><b>Creative</b>: Zen V, Zen Vision, and Zen Vision M 60GB</li>
 <li><b>Onda</b>: VX747, VX767 and VX777</li>
 <li><b>Nintendo</b>: 3DS</li>
 <li><b>iHIFI</b>: 760 and 960</li>
@@ -112,7 +112,7 @@ and <a href="/wiki/SonyNWA20">NW-A20</a> series.</li>
 <caption>Recent news</caption>
 <tr class='tabletop'><th>when</th><th>what</th></tr>
 
-<tr><td nowrap>2026-12-03</td><td>"unstable" ports to the iRiver E150, and Creative Zen Vision series are now available.</td></tr>
+<tr><td nowrap>2026-12-03</td><td>"unstable" ports to the iRiver E150 and Creative Zen Vision M 30GBs are now available.</td></tr>
 <tr><td nowrap>2026-11-15</td><td>Our gerrit, cgit, and bug tracker instances are now login-only due to repeated DoSing by bots.</td></tr>
 <tr><td nowrap>2026-10-16</td><td>An experiental port to the Sony PSP is now available!</td></tr>
 <tr><td nowrap>2026-08-14</td><td>An "unstable" port to the <a href="/wiki/HidizsPort">Hidizs AP80 PRO MAX</a> is now available!</td></tr>

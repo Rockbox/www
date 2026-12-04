@@ -6,7 +6,7 @@
 #define HISTORY_PAGE
 #include "head.t"
 
-<p><i>2026-12-04</i>: An unstable port to the Creative Zen Vision series is available!
+<p><i>2026-12-04</i>: An unstable port to the Creative Zen Vision M 30GB is available!
 
 <p><i>2026-12-03</i>: An unstable port to the iRiver E150 is available!
 
