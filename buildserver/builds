@@ -223,7 +223,7 @@ arm-eabi-gcc950:0:mt:creativezenxfistyleboot:Creative ZEN X-Fi Style - Boot:boot
 arm-eabi-gcc950:0:mt:echor1boot:Echo R1 - Boot:bootloader.echo:2821:tools/configure --target=echor1 --type=b && make
 ####
 # MIPS-based native targets
-mipsel-gcc950:1:mt:irivere150:iriver E150:rockbox.zip:73236:tools/configure --target=iriver150 --type=n && make zip
+mipsel-gcc950:1:mt:irivere150:iriver E150:rockbox.zip:73236:tools/configure --target=irivere150 --type=n && make zip
 mipsel-gcc950:1:mt:ondavx747:Onda VX747:rockbox.zip:109175:tools/configure --target=ondavx747 --type=n && make zip
 mipsel-gcc950:1:mt:ondavx767:Onda VX767:rockbox.zip:29203:tools/configure --target=ondavx767 --type=n && make zip
 mipsel-gcc950:1:mt:ondavx777:Onda VX777:rockbox.zip:109178:tools/configure --target=ondavx777 --type=n && make zip
