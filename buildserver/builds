@@ -50,6 +50,9 @@ sdl2:0:mt:ondavx747sim:Onda VX747 - Simulator:rockboxui:46637:tools/configure --
 sdl2:0:mt:vibe500sim:Packard Bell Vibe 500 - Simulator:rockboxui:46605:tools/configure --target=vibe500 --type=s && make
 sdl2:0:mt:mpiohd200sim:MPIO HD200 - Simulator:rockboxui:35130:tools/configure --target=mpiohd200 --type=s && make
 sdl2:0:mt:mpiohd300sim:MPIO HD300 - Simulator:rockboxui:36224:tools/configure --target=mpiohd300 --type=s && make
+sdl2:0:mt:zenvisionsim:Creative Zen Vision - Simulator:rockboxui:19570:tools/configure --target=zenvision --type=s && make
+sdl2:0:mt:zenvisionm30gbsim:Creative Zen Vision M 30GB - Simulator:rockboxui:49077:tools/configure --target=zenvisionm30gb --type=s && make
+sdl2:0:mt:zenvisionm60gbsim:Creative Zen Vision M 60GB - Simulator:rockboxui:48685:tools/configure --target=zenvisionm60gb --type=s && make
 sdl2:0:mt:creativezenxfi2sim:Creative Zen X-Fi2 - Simulator:rockboxui:47355:tools/configure --target=creativezenxfi2 --type=s && make
 sdl2:0:mt:creativezenxfi3sim:Creative Zen X-Fi3 - Simulator:rockboxui:46915:tools/configure --target=creativezenxfi3 --type=s && make
 sdl2:0:mt:sonynwze360sim:Sony NWZ-E360 - Simulator:rockboxui:46334:tools/configure --target=sonynwze360 --type=s && make
@@ -150,6 +153,9 @@ arm-eabi-gcc950:1:mt:ihifi770:IHIFI 770:rockbox.zip:102928:tools/configure --tar
 arm-eabi-gcc950:1:mt:ihifi770c:IHIFI 770C:rockbox.zip:102891:tools/configure --target=ihifi770c --type=n && make zip
 arm-eabi-gcc950:1:mt:ihifi800:IHIFI 800:rockbox.zip:102674:tools/configure --target=ihifi800 --type=n && make zip
 arm-eabi-gcc950:1:mt:ihifi960:IHIFI 960:rockbox.zip:26034:tools/configure --target=ihifi960 --type=n && make zip
+arm-eabi-gcc950:1:mt:zenvision:Creative Zen Vision:rockbox.zip:28084:tools/configure --target=zenvision --type=n && make zip
+arm-eabi-gcc950:1:mt:zenvisionm30gb:Creative Zen Vision M 30GB:rockbox.zip:106361:tools/configure --target=zenvisionm30gb --type=n && make zip
+arm-eabi-gcc950:1:mt:zenvisionm60gb:Creative Zen Vision M 60GB:rockbox.zip:105885:tools/configure --target=zenvisionm60gb --type=n && make zip
 arm-eabi-gcc950:1:mt:creativezenxfi2:Creative Zen X-Fi2:rockbox.zip:106443:tools/configure --target=creativezenxfi2 --type=n && make zip
 arm-eabi-gcc950:1:mt:creativezenxfi3:Creative Zen X-Fi3:rockbox.zip:105604:tools/configure --target=creativezenxfi3 --type=n && make zip
 arm-eabi-gcc950:1:mt:sonynwze360:Sony NWZ-E360:rockbox.zip:104614:tools/configure --target=sonynwze360 --type=n && make zip
@@ -211,6 +217,9 @@ arm-eabi-gcc950:0:mt:hifietma8boot:HiFi E.T MA8 - Boot:bootloader.rkw:2293:tools
 arm-eabi-gcc950:0:mt:hifietma8cboot:HiFi E.T MA8C - Boot:bootloader.rkw:2291:tools/configure --target=hifietma8c --type=b && make
 arm-eabi-gcc950:0:mt:ihifi760boot:IHIFI 760 - Boot:bootloader.rkw:2264:tools/configure --target=ihifi760 --type=b && make
 arm-eabi-gcc950:0:mt:ihifi960boot:IHIFI 960 - Boot:bootloader.rkw:2264:tools/configure --target=ihifi960 --type=b && make
+arm-eabi-gcc950:0:mt:zenvisionboot:Creative Zen Vision - Boot:bootloader.zenvision:2294:tools/configure --target=zenvision --type=b && make
+arm-eabi-gcc950:0:mt:zenvisionm30gbboot:Creative Zen Vision M 30GB - Boot:bootloader.zenvisionm30gb:2313:tools/configure --target=zenvisionm30gb --type=b && make
+arm-eabi-gcc950:0:mt:zenvisionm60gbboot:Creative Zen Vision M 60GB - Boot:bootloader.zenvisionm60gb:2243:tools/configure --target=zenvisionm60gb --type=b && make
 arm-eabi-gcc950:0:mt:creativezenxfi2boot:Creative Zen X-Fi2 - Boot:bootloader-zenxfi2.creative:2791:tools/configure --target=creativezenxfi2 --type=b && make
 arm-eabi-gcc950:0:mt:creativezenxfi3boot:Creative Zen X-Fi3 - Boot:bootloader-zenxfi3.creative:2784:tools/configure --target=creativezenxfi3 --type=b && make
 arm-eabi-gcc950:0:mt:sonynwze360boot:Sony NWZ-E360 - Boot:bootloader-nwze360.sony:2724:tools/configure --target=sonynwze360 --type=b && make
@@ -453,6 +462,9 @@ sdl2:0:mt:ihifi770wps:IHIFI 770 - Checkwps:checkwps.ihifi770:231:tools/configure
 sdl2:0:mt:ihifi770cwps:IHIFI 770C - Checkwps:checkwps.ihifi770c:231:tools/configure --target=ihifi770c --type=c && make
 sdl2:0:mt:ihifi800wps:IHIFI 800 - Checkwps:checkwps.ihifi800:229:tools/configure --target=ihifi800 --type=c && make
 sdl2:0:mt:ihifi960wps:IHIFI 960 - Checkwps:checkwps.ihifi960:230:tools/configure --target=ihifi960 --type=c && make
+sdl2:0:mt:zenvisionwps:Creative Zen Vision - Checkwps:checkwps.zenvision:251:tools/configure --target=zenvision --type=c && make
+sdl2:0:mt:zenvisionm30gbwps:Creative Zen Vision M 30GB - Checkwps:checkwps.zenvisionm30gb:254:tools/configure --target=zenvisionm30gb --type=c && make
+sdl2:0:mt:zenvisionm60gbwps:Creative Zen Vision M 60GB - Checkwps:checkwps.zenvisionm60gb:258:tools/configure --target=zenvisionm60gb --type=c && make
 sdl2:0:mt:creativezenxfi2wps:Creative Zen X-Fi2 - Checkwps:checkwps.creativezenxfi2:235:tools/configure --target=creativezenxfi2 --type=c && make
 sdl2:0:mt:creativezenxfi3wps:Creative Zen X-Fi3 - Checkwps:checkwps.creativezenxfi3:240:tools/configure --target=creativezenxfi3 --type=c && make
 sdl2:0:mt:sonynwa20wps:Sony NW-A20 - Checkwps:checkwps.sonynwa20:231:tools/configure --target=sonynwa20 --type=c && make
