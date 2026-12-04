@@ -80,7 +80,7 @@ and <a href="/wiki/SonyNWA20">NW-A20</a> series.</li>
 <p>Work has begun on porting Rockbox to these players, but much remains before they are usable:
 
 <ul>
-<li><b>Creative</b>: Zen V</li>
+<li><b>Creative</b>: Zen V, Zen Vision, and Zen Vision M series</li>
 <li><b>Onda</b>: VX747, VX767 and VX777</li>
 <li><b>Nintendo</b>: 3DS</li>
 <li><b>iHIFI</b>: 760 and 960</li>
@@ -112,7 +112,7 @@ and <a href="/wiki/SonyNWA20">NW-A20</a> series.</li>
 <caption>Recent news</caption>
 <tr class='tabletop'><th>when</th><th>what</th></tr>
 
-<tr><td nowrap>2026-12-03</td><td>An "unstable" port to the iRiver E150 player is now available.</td></tr>
+<tr><td nowrap>2026-12-03</td><td>"unstable" ports to the iRiver E150, and Creative Zen Vision series are now available.</td></tr>
 <tr><td nowrap>2026-11-15</td><td>Our gerrit, cgit, and bug tracker instances are now login-only due to repeated DoSing by bots.</td></tr>
 <tr><td nowrap>2026-10-16</td><td>An experiental port to the Sony PSP is now available!</td></tr>
 <tr><td nowrap>2026-08-14</td><td>An "unstable" port to the <a href="/wiki/HidizsPort">Hidizs AP80 PRO MAX</a> is now available!</td></tr>
