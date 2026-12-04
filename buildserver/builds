@@ -11,6 +11,7 @@
 ####
 # Simulator targets
 sdl2:0:mt:erosnativesim:AIGO EROS Q/K (Native) - Simulator:rockboxui:50606:tools/configure --target=erosqnative --type=s && make
+sdl2:0:mt:irivere150sim:iriver E150 - Simulator:rockboxui:46743:tools/configure --target=irivere150 --type=s && make
 sdl2:0:mt:iriverh120sim:iriver H120 - Simulator:rockboxui:40532:tools/configure --target=iriverh120 --type=s && make
 sdl2:0:mt:iriverh300sim:iriver H300 - Simulator:rockboxui:50884:tools/configure --target=iriverh300 --type=s && make
 sdl2:0:mt:ipodnano1gsim:iPod Nano 1G - Simulator:rockboxui:50172:tools/configure --target=ipodnano1g --type=s && make
@@ -222,6 +223,7 @@ arm-eabi-gcc950:0:mt:creativezenxfistyleboot:Creative ZEN X-Fi Style - Boot:boot
 arm-eabi-gcc950:0:mt:echor1boot:Echo R1 - Boot:bootloader.echo:2821:tools/configure --target=echor1 --type=b && make
 ####
 # MIPS-based native targets
+mipsel-gcc950:1:mt:irivere150:iriver E150:rockbox.zip:46804:tools/configure --target=eriver150 --type=n && make zip
 mipsel-gcc950:1:mt:ondavx747:Onda VX747:rockbox.zip:109175:tools/configure --target=ondavx747 --type=n && make zip
 mipsel-gcc950:1:mt:ondavx767:Onda VX767:rockbox.zip:29203:tools/configure --target=ondavx767 --type=n && make zip
 mipsel-gcc950:1:mt:ondavx777:Onda VX777:rockbox.zip:109178:tools/configure --target=ondavx777 --type=n && make zip
@@ -232,6 +234,7 @@ mipsel-gcc950:1:mt:erosqnative:AIGO EROS Q/K (Native):rockbox.zip:110705:tools/c
 mipsel-gcc950:1:mt:hibyr1native:Hiby R1 (Native):rockbox.zip:106000:tools/configure --target=hibyr1native --type=n && make zip
 ####
 # MIPS-based native bootloaders
+mipsel-gcc950:0:mt:irivere150boot:iriver E150 - Boot:bootloader.e150:46801:tools/configure --target=eriver150 --type=b && make zip
 mipsel-gcc950:0:mt:ondavx747boot:Onda VX747 - Boot:ccpmp.bin:2572:tools/configure --target=ondavx747 --type=b && make
 mipsel-gcc950:0:mt:ondavx767boot:Onda VX767 - Boot:ccpmp.bin:2539:tools/configure --target=ondavx767 --type=b && make
 mipsel-gcc950:0:mt:ondavx777boot:Onda VX777 - Boot:ccpmp.bin:2558:tools/configure --target=ondavx777 --type=b && make
@@ -380,6 +383,8 @@ mipsel-gcc950,latex:1:st:erosqnativemanual:AIGO EROS Q/K - Manual:rockbox-manual
 mipsel-gcc950,latex:1:st:erosqnativehtmlmanual:AIGO EROS Q/K - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=erosqnative --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 mipsel-gcc950,latex:1:st:fiiom3kmanual:FiiO M3K - Manual:rockbox-manual.pdf:1753:tools/configure --target=fiiom3k --type=n && make MAKEFLAGS= manual
 mipsel-gcc950,latex:1:st:fiiom3khtmlmanual:FiiO M3K - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=fiiom3k --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+mipsel-gcc950,latex:1:st:irivere150manual:iriver E150 - Manual:rockbox-manual.pdf:1669:tools/configure --target=irivere150 --type=n && make MAKEFLAGS= manual
+mipsel-gcc950,latex:1:st:irivere150htmlmanual:iriver E150 - HTML Manual:rockbox-manual.zip:0:tools/configure --target=irivere150 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 mipsel-gcc950,latex:1:st:shanlingq1manual:Shanling Q1 - Manual:rockbox-manual.pdf:1689:tools/configure --target=shanlingq1 --type=n && make MAKEFLAGS= manual
 mipsel-gcc950,latex:1:st:shanlingq1htmlmanual:Shanling Q1 - HTML Manual:rockbox-manual.zip:1600:tools/configure --target=shanlingq1 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 mipsel-gcc950,latex:1:st:xduoox3manual:xDuoo X3 - Manual:rockbox-manual.pdf:1633:tools/configure --target=xduoox3 --type=n && make MAKEFLAGS= manual
@@ -390,6 +395,7 @@ funkey-sdk,latex:1:st:rgnanomanual:Anbernic RG Nano - Manual :rockbox-manual.pdf
 funkey-sdk,latex:1:st:rgnanohtmlmanual:Anbernic RG Nano - HTML Manual :rockbox-manual.zip:1600:tools/configure --target=rgnano --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 ####
 # CheckWPS builds
+sdl2:0:mt:iriverhe150wps:iriver E150 - Checkwps:checkwps.iriverhe150:255:tools/configure --target=irivere150 --type=c && make
 sdl2:0:mt:iriverh120wps:iriver H120 - Checkwps:checkwps.iriverh120:229:tools/configure --target=iriverh120 --type=c && make
 sdl2:0:mt:iriverh300wps:iriver H300 - Checkwps:checkwps.iriverh300:239:tools/configure --target=iriverh300 --type=c && make
 sdl2:0:mt:ipodnano1gwps:iPod Nano - Checkwps:checkwps.ipodnano1g:229:tools/configure --target=ipodnano1g --type=c && make
