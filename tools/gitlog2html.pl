@@ -23,6 +23,7 @@ my %skip_tags = ('change-id' => 1,
                  'credit' => 1,
                  'builds on change-id' => 1,
                  'ai provenance' => 1,
+                 'ai assistance' => 1,
                  'signed-off-by' => 1);
 
 my $urlroot="//git.rockbox.org/cgit/rockbox.git";
