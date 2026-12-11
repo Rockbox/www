@@ -514,3 +514,8 @@ qt6,x86_64,Linux:0:mt:rbthemex64lin:Rockbox Theme Editor - x86_64/Linux:themeedi
 #qt6,win32:0:mt:rbutilwin32:Rockbox Utility - Win32:rbutilqt/RockboxUtility.exe:134324:mingw32-cmake %SRCDIR%/utils && make deploy_RockboxUtility
 qt6,win64:0:mt:rbutilwin64:Rockbox Utility - Win64:RockboxUtility.zip:64855:mingw64-cmake %SRCDIR%/utils && make deploy_RockboxUtility
 qt6,Darwin:1:mt:rbutilmacos:Rockbox Utility - MacOS:RockboxUtility.dmg:70000:cmake %SRCDIR%/utils && make deploy_RockboxUtility
+###
+# Virtual platforms
+m68k-gcc950:0:mt:rbvpcf:QEMU Virtual ColdFire:rockbox.rbvp:63555:tools/configure --target=rbvpcf --type=n && make
+mipsel-gcc950:0:mt:rbvpmips:QEMU Virtual MIPS:rockbox.rbvp:99665:tools/configure --target=rbvpmips --type=n && make
+arm-eabi-gcc950:0:mt:rbvparm:QEMU Virtual ARMv5:rockbox.rbvp:99049:tools/configure --target=rbvparm --type=n && make
