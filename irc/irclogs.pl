@@ -1,10 +1,10 @@
-#!/usr/bin/perl
+#!/usr/bin/perl -w
 
 require "../date.pm";
 
 my $logdir = "/home/rockbox/irc-logs/";
 
-open FLIST, "-|", "find $logdir -name 'rockbox*.txt'" or
+open FLIST, "-|", "find $logdir -name 'rockbox*.txt' -o -name '*.log'" or
   die "Can't execute find: $!";
 
 my @logs;
@@ -15,16 +15,17 @@ while (<FLIST>) {
   push @logs, $_;
 }
 
-close DIR;
+close FLIST;
 
 my %y;
 my %ym;
 my %ymd;
 for (@logs) {
-    /(\d\d\d\d)(\d\d)(\d\d)/;
-    $y{$1}++;
-    $ym{$1.$2}++;
-    $ymd{$1.$2.$3}++;
+    if (/(\d\d\d\d)-?(\d\d)-?(\d\d)/) {
+      $y{$1}++;
+      $ym{$1.$2}++;
+      $ymd{$1.$2.$3}++;
+    }
 }
 
 print "Content-type: text/html\n\n";
