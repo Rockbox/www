@@ -124,7 +124,7 @@ for(reverse sort { $log{$a} cmp $log{$b} } keys %log) {
     }
     else {
         my $st = $start{$s};      
-        my $s = file2url($start{$s});
+        my $s = file2url($st);
 
         $thr = "$numthr";
         if($st) {
@@ -245,6 +245,7 @@ sub getthreads {
 
         my $s= $subject;
 
+        $s =~ s/\[SPAM\] //g;
         $s =~ s/^((Sv|Réf[. ]*|Re *|RE\.|Fwd|AW|FW|Re\[(\d+)\]): *)*//ig;
         $s =~ s/[ \t\n]+/ /g;
 
