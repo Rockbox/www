@@ -1,4 +1,4 @@
-#!/usr/bin/perl
+#!/usr/bin/perl -w
 
 require "./nicedate.pm";
 require "CGI.pm";
@@ -9,7 +9,9 @@ my %listnames = ('rockbox' => 'Users',
                  'rockbox-dev' => 'Devel');
 
 my %listrealname = ('rockbox' => 'rockbox',
-                    'rockbox-dev' => 'rockbox-dev');
+                    'rockbox-dev' => 'rockbox-dev',
+                    '/rockbox' => 'rockbox',
+                    '/rockbox-dev' => 'rockbox-dev');
 
 opendir(DIR, $tree) || die "can't opendir $tree: $!";
 my @archives = grep { /^(.*)-(\d\d\d\d)-(\d\d)$/ && -d "$tree/$_" } readdir(DIR);
@@ -155,20 +157,12 @@ for(reverse sort { $log{$a} cmp $log{$b} } keys %log) {
         my $listdesc = listname2desc($list);
         my $listurl="//www.rockbox.org/mail/#".$listrealname{$list};
 
-        print "<tr class=\"%s\">";
+        print "<tr>"; # class=??
         my $line;
         if ($compact) {
-            printf("<td>%s</td>$subjectline<td>%s</td></tr>\n",
-                   $stamp,
-                   $short);
-        }
-        else {
-            printf("$subjectline<td>%s</td><td>%s</td><td>%s</td><td><a href=\"%s\">%s</a></td></tr>\n",
-                   $stamp,
-                   $short,
-                   $thr,
-                   $listurl,
-                   $listdesc);
+            print("<td>$stamp</td>$subjectline<td>$short</td></tr>\n");
+        } else {
+            print("$subjectline<td>$stamp</td><td>$short</td><td>$thr</td><td><a href=\"$listurl\">$listdesc</a></td></tr>\n");
         }
 
         if(++$c>=$numberoutput) {
