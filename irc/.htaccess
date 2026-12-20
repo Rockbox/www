@@ -1,3 +1,4 @@
 RewriteEngine On
 RewriteRule log-([0-9]+)$ reader.cgi?date=$1 [L]
 RewriteRule log-today$ reader.cgi [L]
+RewriteRule logs/.* - [R=403,L]

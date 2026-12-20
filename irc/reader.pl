@@ -1,8 +1,9 @@
 #!/usr/bin/perl
 #
-# reader.pl - reads irc logs from the Dancer bot and produces pretty HTML
+# reader.pl - reads irc logs from the Rockbox log bot and produces pretty HTML
 #
 # Copyright 2007 Björn Stenberg <bjorn@haxx.se>
+# Copyright 2026 Solomon Peachy <pizza@shaftnet.org>
 #
 # This program is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -17,10 +18,17 @@
 use CGI 'escapeHTML', 'param';
 use POSIX 'strftime', 'mktime';
 
-# hardcoded log format for dancer irc bot
+# Figure out if the user is logged in to _something_
+my $q = CGI->new;
+my $session_id = $session_id = $q->cookie('SMFCookie771');
+if ($session_id eq '') {
+   $session_id = $q->cookie('flyspray_userid');
+}
 
+# Usual rigamarole
 my $logdir = "/home/rockbox/irc-logs";
 my $today = strftime "%Y%m%d", localtime;
+my $week = 0;
 my $date = param('date') + 0;
 my ($year, $month, $day) = (0, 0, 0);
 my $dancer = 0;  # 1 for dancer log format, 0 otherwise
@@ -40,6 +48,10 @@ if ($date == 0) {
     exit;
 }
 
+if ($date >= ($today-7)) {
+   $week = 1;
+}
+
 if ($date == $today) {
     $today = 1;
     $realfile = "$logdir/#rockbox/$year-$month-$day.log";
@@ -54,6 +66,17 @@ if ($date == $today) {
         $realfile = "$logdir/$year/$file";
     }
 }
+
+# If no session
+if ($session_id eq '' && !$today && !$week) {
+    print $q->header(
+       -type   => 'text/html',
+       -status => '403 Permission Denied',
+    );
+    print "<h1>You must be logged into Rockbox's bug tracker or forum to view IRC logs over one week old.</h1>\n";
+    exit;
+}
+
 
 if (open NICKS, "<committers.txt") {
     foreach $line (<NICKS>) {
