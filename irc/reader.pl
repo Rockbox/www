@@ -24,6 +24,9 @@ my $session_id = $session_id = $q->cookie('SMFCookie771');
 if ($session_id eq '') {
    $session_id = $q->cookie('flyspray_userid');
 }
+if ($session_id eq '') {
+   $session_id = $q->cookie('GerritAccount');
+}
 
 # Usual rigamarole
 my $logdir = "/home/rockbox/irc-logs";
@@ -73,7 +76,7 @@ if ($session_id eq '' && !$today && !$week) {
        -type   => 'text/html',
        -status => '403 Permission Denied',
     );
-    print "<h1>You must be logged into Rockbox's bug tracker or forum to view IRC logs over one week old.</h1>\n";
+    print "<h1>You must be logged into Rockbox's bug tracker, gerrit, or forum to view IRC logs over one week old.</h1>\n";
     exit;
 }
 
