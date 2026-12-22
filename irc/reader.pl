@@ -306,7 +306,7 @@ sub parsechunk {
             }
 
             # tag URLs
-            if ($message =~ m!((http|https|ftp)://[^\)\s,]+)!) {
+            if ($message =~ m!((?:http|https|ftp)://(?:[^\)\s,]|(?<=topic),|(?<=board),)+)!) {
                 my $url = $1;
                 my $showurl = $url;
                 $showurl =~ s|([/&])|<wbr>$1|g;
