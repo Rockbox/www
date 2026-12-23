@@ -490,7 +490,7 @@ sdl2:0:mt:agptekrockernativewps:Agptek Rocker (Native) - Checkwps:checkwps.agpte
 sdl2:0:mt:xduoox3wps:Xduoo X3 - Checkwps:checkwps.xduoox3:245:tools/configure --target=xduoox3 --type=c && make
 sdl2:0:mt:xduoox3iiwps:Xduoo X3ii - Checkwps:checkwps.xduoox3ii:252:tools/configure --target=xduoox3ii --type=c && make
 sdl2:0:mt:xduoox20wps:Xduoo X20 - Checkwps:checkwps.xduoox20:254:tools/configure --target=xduoox20 --type=c && make
-sdl2:0:mt:erosqnativewps:AIGO EROS Q/K - Checkwps:checkwps.erosqnative:254:tools/configure --target=aigoerosqnative --type=c && make
+sdl2:0:mt:erosqnativewps:AIGO EROS Q/K - Checkwps:checkwps.erosqnative:254:tools/configure --target=erosqnative --type=c && make
 sdl2:0:mt:aigoerosqwps:AIGO EROS Q/K (Hosted) - Checkwps:checkwps.aigoerosq:254:tools/configure --target=aigoerosq --type=c && make
 sdl2:0:mt:surfansf28wps:Surfans F28 - Checkwps:checkwps.surfansf28:258:tools/configure --target=surfansf28 --type=c && make
 sdl2:0:mt:hibyr1wps:Hiby R1 (Hosted) - Checkwps:checkwps.hibyr1:259:tools/configure --target=hibyr1 --type=c && make
