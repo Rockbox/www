@@ -62,11 +62,11 @@ sdl2:0:mt:creativezenxfi2sim:Creative Zen X-Fi2 - Simulator:rockboxui:44009:tool
 sdl2:0:mt:creativezenxfi3sim:Creative Zen X-Fi3 - Simulator:rockboxui:43606:tools/configure --target=creativezenxfi3 --type=s && make
 sdl2:0:mt:creativezenmozaicsim:Creative ZEN Mozaic - Simulator:rockboxui:43301:tools/configure --target=creativezenmozaic --type=s && make
 sdl2:0:mt:creativezenxfistylesim:Creative ZEN X-Fi Style - Simulator:rockboxui:43808:tools/configure --target=creativezenxfistyle --type=s && make
-sdl2:0:mt:agptekrockersim:Agptek Rocker - Simulator:rockboxui:42747:tools/configure --target=agptekrocker --type=s && make
+sdl2:0:mt:agptekrockersim:Agptek Rocker (Hosted) - Simulator:rockboxui:42747:tools/configure --target=agptekrocker --type=s && make
 sdl2:0:mt:xduoox3sim:Xduoo X3 - Simulator:rockboxui:29394:tools/configure --target=xduoox3 --type=s && make
 sdl2:0:mt:xduoox3iisim:Xduoo X3ii - Simulator:rockboxui:43711:tools/configure --target=xduoox3ii --type=s && make
 sdl2:0:mt:xduoox20sim:Xduoo X20 - Simulator:rockboxui:43631:tools/configure --target=xduoox20 --type=s && make
-sdl2:0:mt:aigoerosqsim:AIGO EROS Q/K - Simulator:rockboxui:46967:tools/configure --target=aigoerosq --type=s && make
+sdl2:0:mt:aigoerosqsim:AIGO EROS Q/K (Hosted) - Simulator:rockboxui:46967:tools/configure --target=aigoerosq --type=s && make
 sdl2:0:mt:shanlingq1sim:Shanling Q1 - Simulator:rockboxui:43559:tools/configure --target=shanlingq1 --type=s && make
 sdl2:0:mt:ihifi770sim:IHIFI 770 - Simulator:rockboxui:42740:tools/configure --target=ihifi770 --type=s && make
 sdl2:0:mt:ihifi770csim:IHIFI 770C - Simulator:rockboxui:42729:tools/configure --target=ihifi770c --type=s && make
@@ -76,7 +76,7 @@ sdl2:0:mt:samsungypr0sim:Samsung YP-R0 - Simulator:rockboxui:46278:tools/configu
 #sdl2:0:mt:samsungypr1sim:Samsung YP-R1 - Simulator:rockboxui:118270:tools/configure --target=samsungypr1 --type=s && make
 sdl2:0:mt:fiiom3ksim:FiiO M3K - Simulator:rockboxui:43746:tools/configure --target=fiiom3k --type=s && make
 sdl2,funkey-sdk:0:mt:rgnanosim:Anbernic RG Nano - Simulator:rockboxui:40598:tools/configure --target=rgnano --type=s && make
-sdl2:0:mt:hibyr1sim:Hiby R1 - Simulator:rockboxui:43674:tools/configure --target=hibyr1 --type=s && make
+sdl2:0:mt:hibyr1sim:Hiby R1 (Hosted) - Simulator:rockboxui:43674:tools/configure --target=hibyr1 --type=s && make
 sdl2:0:mt:hibyr3proiisim:Hiby R3Pro II - Simulator:rockboxui:43682:tools/configure --target=hibyr3proii --type=s && make
 sdl2:0:mt:hidizsap80maxsim:Hidizs AP80 MAX - Simulator:rockboxui:43500:tools/configure --target=hidizsap80max --type=s && make
 ####
@@ -232,6 +232,7 @@ arm-eabi-gcc950:0:mt:creativezenxfistyleboot:Creative ZEN X-Fi Style - Boot:boot
 arm-eabi-gcc950:0:mt:echor1boot:Echo R1 - Boot:bootloader.echo:2607:tools/configure --target=echor1 --type=b && make
 ####
 # MIPS-based native targets
+mipsel-gcc950:1:mt:agptekrockernative:Agptek Rocker:rockbox.zip:71005:tools/configure --target=agptekrockernative --type=n && make zip
 mipsel-gcc950:1:mt:irivere150:iriver E150:rockbox.zip:68511:tools/configure --target=irivere150 --type=n && make zip
 mipsel-gcc950:1:mt:ondavx747:Onda VX747:rockbox.zip:74092:tools/configure --target=ondavx747 --type=n && make zip
 mipsel-gcc950:1:mt:ondavx767:Onda VX767:rockbox.zip:28223:tools/configure --target=ondavx767 --type=n && make zip
@@ -239,10 +240,11 @@ mipsel-gcc950:1:mt:ondavx777:Onda VX777:rockbox.zip:74275:tools/configure --targ
 mipsel-gcc950:1:mt:xduoox3:Xduoo X3:rockbox.zip:49804:tools/configure --target=xduoox3 --type=n && make zip
 mipsel-gcc950:1:mt:fiiom3k:FiiO M3K:rockbox.zip:73028:tools/configure --target=fiiom3k --type=n && make zip
 mipsel-gcc950:1:mt:shanlingq1:Shanling Q1:rockbox.zip:72730:tools/configure --target=shanlingq1 --type=n && make zip
-mipsel-gcc950:1:mt:erosqnative:AIGO EROS Q/K (Native):rockbox.zip:77053:tools/configure --target=erosqnative --type=n && make zip
-mipsel-gcc950:1:mt:hibyr1native:Hiby R1 (Native):rockbox.zip:73343:tools/configure --target=hibyr1native --type=n && make zip
+mipsel-gcc950:1:mt:erosqnative:AIGO EROS Q/K:rockbox.zip:77053:tools/configure --target=erosqnative --type=n && make zip
+mipsel-gcc950:1:mt:hibyr1native:Hiby R1:rockbox.zip:73343:tools/configure --target=hibyr1native --type=n && make zip
 ####
 # MIPS-based native bootloaders
+mipsel-gcc950:0:mt:agptekrockernativeboot:Agptek Rocker - Boot:bootloader.rockern:2643:tools/configure --target=agptekrockernative --type=b && make
 mipsel-gcc950:0:mt:irivere150boot:iriver E150 - Boot:bootloader.e150:2555:tools/configure --target=irivere150 --type=b && make zip
 mipsel-gcc950:0:mt:ondavx747boot:Onda VX747 - Boot:ccpmp.bin:2296:tools/configure --target=ondavx747 --type=b && make
 mipsel-gcc950:0:mt:ondavx767boot:Onda VX767 - Boot:ccpmp.bin:2290:tools/configure --target=ondavx767 --type=b && make
@@ -250,8 +252,8 @@ mipsel-gcc950:0:mt:ondavx777boot:Onda VX777 - Boot:ccpmp.bin:2294:tools/configur
 mipsel-gcc950:0:mt:xduoox3boot:Xduoo X3 - Boot:bootloader-x3.bin:2037:tools/configure --target=xduoox3 --type=b && make
 mipsel-gcc950:0:mt:fiiom3kboot:FiiO M3K - Boot:bootloader.m3k:2706:tools/configure --target=fiiom3k --type=b && make
 mipsel-gcc950:0:mt:shanlingq1boot:Shanling Q1 - Boot:bootloader.q1:2715:tools/configure --target=shanlingq1 --type=b && make
-mipsel-gcc950:0:mt:erosqnativeboot:AIGO EROS Q/K (Native) v1/v2 - Boot:bootloader.erosq:2767:tools/configure --target=erosqnative --type=b && make
-mipsel-gcc950:0:mt:hibyr1nativeboot:Hiby R1 (Native) - Boot:bootloader.r1:2844:tools/configure --target=hibyr1native --type=b && make
+mipsel-gcc950:0:mt:erosqnativeboot:AIGO EROS Q/K - Boot:bootloader.erosq:2767:tools/configure --target=erosqnative --type=b && make
+mipsel-gcc950:0:mt:hibyr1nativeboot:Hiby R1 - Boot:bootloader.r1:2844:tools/configure --target=hibyr1native --type=b && make
 ####
 # Android and other funky targets
 android-ndk10sdk19:0:mt:android480x800:Android 480x800:rockbox.apk:15674:tools/configure --target=android --type=n --lcdwidth=480 --lcdheight=800 && make apk
@@ -284,24 +286,22 @@ arm-rb-gcc950:0:mt:sonynwza860boot:Sony NWZ-A860 - Boot:bootloader-nwza860.sony:
 arm-rb-gcc950:0:mt:sonynwzs750boot:Sony NWZ-S750 - Boot:bootloader-nwzs750.sony:1444:tools/configure --target=sonynwzs750 --type=b && make
 ####
 # MIPS hosted targets
-mipsel-rb-gcc950:1:mt:agptekrocker:Agptek Rocker:rockbox.zip:79875:tools/configure --target=agptekrocker --type=n && make zip
-mipsel-rb-gcc950:1:mt:agptekrockernative:Agptek Rocker (Native):rockbox.zip:71005:tools/configure --target=agptekrockernative --type=n && make zip
+mipsel-rb-gcc950:1:mt:agptekrocker:Agptek Rocker (Hosted):rockbox.zip:79875:tools/configure --target=agptekrocker --type=n && make zip
 mipsel-rb-gcc950:1:mt:xduoox3ii:xDuoo X3ii:rockbox.zip:83725:tools/configure --target=xduoox3ii --type=n && make zip
 mipsel-rb-gcc950:1:mt:xduoox20:xDuoo X20:rockbox.zip:83735:tools/configure --target=xduoox20 --type=n && make zip
-mipsel-rb-gcc950:1:mt:aigoerosq:AIGO EROS Q/K:rockbox.zip:91067:tools/configure --target=aigoerosq --type=n && make zip
+mipsel-rb-gcc950:1:mt:aigoerosq:AIGO EROS Q/K (Hosted):rockbox.zip:91067:tools/configure --target=aigoerosq --type=n && make zip
 mipsel-rb-gcc950:1:mt:surfansf28:Surfans F28:rockbox.zip:31034:tools/configure --target=surfansf28 --type=n && make zip
-mipsel-rb-gcc950:1:mt:hibyr1:Hiby R1:rockbox.zip:81596:tools/configure --target=hibyr1 --type=n && make zip
+mipsel-rb-gcc950:1:mt:hibyr1:Hiby R1 (Hosted):rockbox.zip:81596:tools/configure --target=hibyr1 --type=n && make zip
 mipsel-rb-gcc950:1:mt:hibyr3proii:Hiby R3Pro II:rockbox.zip:81541:tools/configure --target=hibyr3proii --type=n && make zip
 mipsel-rb-gcc950:1:mt:hidizsap80max:Hidizs AP80 MAX:rockbox.zip:80875:tools/configure --target=hidizsap80max --type=n && make zip
 ####
 # MIPS hosted bootloaders
-mipsel-rb-gcc950:0:mt:agptekrockerboot:Agptek Rocker - Boot:bootloader.rocker:1624:tools/configure --target=agptekrocker --type=b && make
-mipsel-rb-gcc950:0:mt:agptekrockernativeboot:Agptek Rocker (Native) - Boot:bootloader.rockern:2643:tools/configure --target=agptekrockernative --type=b && make
+mipsel-rb-gcc950:0:mt:agptekrockerboot:Agptek Rocker (Hosted) - Boot:bootloader.rocker:1624:tools/configure --target=agptekrocker --type=b && make
 mipsel-rb-gcc950:0:mt:xduoox3iiboot:xDuoo X3ii - Boot:bootloader.x3ii:1935:tools/configure --target=xduoox3ii --type=b && make
 mipsel-rb-gcc950:0:mt:xduoox20boot:xDuoo X20 - Boot:bootloader.x20:1932:tools/configure --target=xduoox20 --type=b && make
-mipsel-rb-gcc950:0:mt:aigoerosqboot:AIGO Eros Q/K - Boot:bootloader.erosq:2034:tools/configure --target=aigoerosq --type=b && make
+mipsel-rb-gcc950:0:mt:aigoerosqboot:AIGO Eros Q/K (Hosted)- Boot:bootloader.erosq:2034:tools/configure --target=aigoerosq --type=b && make
 mipsel-rb-gcc950:0:mt:surfansf28boot:Surfans F28 - Boot:bootloader.f28:2023:tools/configure --target=surfansf28 --type=b && make
-mipsel-rb-gcc950:0:mt:hibyr1boot:Hiby R1 - Boot:bootloader.r1:1650:tools/configure --target=hibyr1 --type=b && make
+mipsel-rb-gcc950:0:mt:hibyr1boot:Hiby R1 (Hosted) - Boot:bootloader.r1:1650:tools/configure --target=hibyr1 --type=b && make
 mipsel-rb-gcc950:0:mt:hibyr3proiiboot:Hiby R3Pro II - Boot:bootloader.r3proii:1645:tools/configure --target=hibyr3proii --type=b && make
 mipsel-rb-gcc950:1:mt:hidizsap80maxboot:Hidizs AP80 MAX - Boot:bootloader.ap80max:1617:tools/configure --target=hidizsap80max --type=b && make
 ####
@@ -398,8 +398,10 @@ mipsel-gcc950,latex:1:st:shanlingq1manual:Shanling Q1 - Manual:rockbox-manual.pd
 mipsel-gcc950,latex:1:st:shanlingq1htmlmanual:Shanling Q1 - HTML Manual:rockbox-manual.zip:0:tools/configure --target=shanlingq1 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 mipsel-gcc950,latex:1:st:xduoox3manual:xDuoo X3 - Manual:rockbox-manual.pdf:1484:tools/configure --target=xduoox3 --type=n && make MAKEFLAGS= manual
 mipsel-gcc950,latex:1:st:xduoox3htmlmanual:xDuoo X3 - HTML Manual:rockbox-manual.zip:0:tools/configure --target=xduoox3 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
-mipsel-rb-gcc950,latex:1:st:agptekrockermanual:Agptek Rocker - Manual:rockbox-manual.pdf:1551:tools/configure --target=agptekrocker --type=n && make MAKEFLAGS= manual
-mipsel-rb-gcc950,latex:1:st:agptekrockerhtmlmanual:Agptek Rocker - HTML Manual:rockbox-manual.zip:0:tools/configure --target=agptekrocker --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+mipsel-gcc950,latex:1:st:agptekrockernativemanual:Agptek Rocker - Manual:rockbox-manual.pdf:1551:tools/configure --target=agptekrockernative --type=n && make MAKEFLAGS= manual
+mipsel-gcc950,latex:1:st:agptekrockernativehtmlmanual:Agptek Rocker - HTML Manual:rockbox-manual.zip:0:tools/configure --target=agptekrockernative --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+mipsel-rb-gcc950,latex:1:st:agptekrockermanual:Agptek Rocker (Hosted) - Manual:rockbox-manual.pdf:1551:tools/configure --target=agptekrocker --type=n && make MAKEFLAGS= manual
+mipsel-rb-gcc950,latex:1:st:agptekrockerhtmlmanual:Agptek Rocker (Hosted) - HTML Manual:rockbox-manual.zip:0:tools/configure --target=agptekrocker --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 funkey-sdk,latex:1:st:rgnanomanual:Anbernic RG Nano - Manual :rockbox-manual.pdf:1698:tools/configure --target=rgnano --type=n && make MAKEFLAGS= manual
 funkey-sdk,latex:1:st:rgnanohtmlmanual:Anbernic RG Nano - HTML Manual :rockbox-manual.zip:0:tools/configure --target=rgnano --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 ####
@@ -488,13 +490,14 @@ sdl2:0:mt:agptekrockernativewps:Agptek Rocker (Native) - Checkwps:checkwps.agpte
 sdl2:0:mt:xduoox3wps:Xduoo X3 - Checkwps:checkwps.xduoox3:245:tools/configure --target=xduoox3 --type=c && make
 sdl2:0:mt:xduoox3iiwps:Xduoo X3ii - Checkwps:checkwps.xduoox3ii:252:tools/configure --target=xduoox3ii --type=c && make
 sdl2:0:mt:xduoox20wps:Xduoo X20 - Checkwps:checkwps.xduoox20:254:tools/configure --target=xduoox20 --type=c && make
-sdl2:0:mt:aigoerosqwps:AIGO EROS Q/K - Checkwps:checkwps.aigoerosq:254:tools/configure --target=aigoerosq --type=c && make
+sdl2:0:mt:erosqnativewps:AIGO EROS Q/K - Checkwps:checkwps.erosqnative:254:tools/configure --target=aigoerosqnative --type=c && make
+sdl2:0:mt:aigoerosqwps:AIGO EROS Q/K (Hosted) - Checkwps:checkwps.aigoerosq:254:tools/configure --target=aigoerosq --type=c && make
 sdl2:0:mt:surfansf28wps:Surfans F28 - Checkwps:checkwps.surfansf28:258:tools/configure --target=surfansf28 --type=c && make
-sdl2:0:mt:hibyr1wps:Hiby R1 - Checkwps:checkwps.hibyr1:259:tools/configure --target=hibyr1 --type=c && make
+sdl2:0:mt:hibyr1wps:Hiby R1 (Hosted) - Checkwps:checkwps.hibyr1:259:tools/configure --target=hibyr1 --type=c && make
 sdl2:0:mt:hibyr3proiiwps:Hiby R3Pro II - Checkwps:checkwps.hibyr3proii:257:tools/configure --target=hibyr3proii --type=c && make
 sdl2:0:mt:hidizsap80maxwps:Hidizds AP80 MAX - Checkwps:checkwps.hidizsap80max:257:tools/configure --target=hidizsap80max --type=c && make
 sdl2:0:mt:fiiom3kwps:FiiO M3K - Checkwps:checkwps.fiiom3k:257:tools/configure --target=fiiom3k --type=c && make
-sdl2:0:mt:hibyr1nativewps:Hiby R1 (Native) - Checkwps:checkwps.hibyr1native:258:tools/configure --target=hibyr1native --type=c && make
+sdl2:0:mt:hibyr1nativewps:Hiby R1 - Checkwps:checkwps.hibyr1native:258:tools/configure --target=hibyr1native --type=c && make
 sdl2:0:mt:shanlingq1wps:Shanling Q1 - Checkwps:checkwps.shanlingq1:258:tools/configure --target=shanlingq1 --type=c && make
 sdl2,funkey-sdk:0:mt:rgnanowps:Anbernic RG Nano - Checkwps:checkwps.rgnano:278:tools/configure --target=rgnano --type=c && make
 ###
