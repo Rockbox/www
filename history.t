@@ -6,6 +6,8 @@
 #define HISTORY_PAGE
 #include "head.t"
 
+<p><i>2026-12-22</i>: The hosted agptekrocker port has been deprecated in favor of the new agptekrockernative port.
+
 <p><i>2026-12-04</i>: An unstable port to the Creative Zen Vision M 30GB is available!
 
 <p><i>2026-12-03</i>: An unstable port to the iRiver E150 is available!

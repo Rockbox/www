@@ -21,7 +21,7 @@ Rockbox is a free replacement firmware for digital music players. It runs on a w
 
 <li><b>AIGO</b>: <a href="/wiki/AIGOErosQK">Eros Q / Eros K</a> (aka HIFI WALKER H2, AGPTek H3, and Surfans F20)
 <li><b>Apple</b>: iPod 1g through 6g (Classic), iPod Mini, iPod Nano 1g, iPod Nano 2g
-<li><b>Agptek</b>: <a href="/wiki/AgptekRocker">Rocker (aka Benjie T6)</a>
+<li><b>Agptek</b>: <a href="/wiki/AgptekRocker">Rocker</a> (aka Benjie T6)
 <li><b>Archos</b>: Jukebox 5000, 6000, Studio, Recorder, FM Recorder, Recorder V2 and Ondio
 <li><b>Cowon</b>: iAudio X5, X5V, X5L, M5, M5L, M3 and M3L
 
@@ -112,11 +112,11 @@ and <a href="/wiki/SonyNWA20">NW-A20</a> series.</li>
 <caption>Recent news</caption>
 <tr class='tabletop'><th>when</th><th>what</th></tr>
 
+<tr><td nowrap>2026-12-22</td><td>The hosted agptekrocker port has been deprecated in favor of the new agptekrockernative port.</td></tr>
 <tr><td nowrap>2026-12-03</td><td>"unstable" ports to the iRiver E150 and Creative Zen Vision M 30GBs are now available.</td></tr>
 <tr><td nowrap>2026-11-15</td><td>Our gerrit, cgit, and bug tracker instances are now login-only due to repeated DoSing by bots.</td></tr>
 <tr><td nowrap>2026-10-16</td><td>An experiental port to the Sony PSP is now available!</td></tr>
 <tr><td nowrap>2026-08-14</td><td>An "unstable" port to the <a href="/wiki/HidizsPort">Hidizs AP80 PRO MAX</a> is now available!</td></tr>
-<tr><td nowrap>2025-12-28</td><td>An "unstable" port to the <a href="/wiki/HibyPort">Hiby R1 and R3ProII</a> is now available!</td></tr>
 
 </table>
 <small><a href="history.html">Older news</a>
