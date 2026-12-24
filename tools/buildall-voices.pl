@@ -156,6 +156,7 @@ if ($proc_count > 1) {
     for (my $child_no = 0; $child_no < $proc_count; $child_no++) {
         $kid = fork();
         if ($kid == 0) {
+	    $ENV{"PIPER_HTTP_PORT"} = 40400 + $child_no;
             last;
         } else {
             push @children, $kid;
