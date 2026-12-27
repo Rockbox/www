@@ -77,6 +77,7 @@ sdl2:0:mt:samsungypr0sim:Samsung YP-R0 - Simulator:rockboxui:46278:tools/configu
 sdl2:0:mt:fiiom3ksim:FiiO M3K - Simulator:rockboxui:43746:tools/configure --target=fiiom3k --type=s && make
 sdl2,funkey-sdk:0:mt:rgnanosim:Anbernic RG Nano - Simulator:rockboxui:40598:tools/configure --target=rgnano --type=s && make
 sdl2:0:mt:hibyr1sim:Hiby R1 (Hosted) - Simulator:rockboxui:43674:tools/configure --target=hibyr1 --type=s && make
+sdl2:0:mt:hibyr1nativesim:Hiby R1 - Simulator:rockboxui:43674:tools/configure --target=hibyr1native --type=s && make
 sdl2:0:mt:hibyr3proiisim:Hiby R3Pro II - Simulator:rockboxui:43682:tools/configure --target=hibyr3proii --type=s && make
 sdl2:0:mt:hidizsap80maxsim:Hidizs AP80 MAX - Simulator:rockboxui:43500:tools/configure --target=hidizsap80max --type=s && make
 ####
