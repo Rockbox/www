@@ -20,7 +20,7 @@ sub buildtable {
             my $version = "";
             my $rev="broken?";
 	    my @ver = `unzip -p data/rockbox-$m.zip .rockbox/rockbox-info.txt rockbox-info.txt`;
-	    my $unusable = exists($usables{$m}) ? "" : " (not recommended)";
+	    my $unusable = exists($usables{$m}) ? "" : "<br>(no dailies)";
 	    $version = (grep /^Version/, @ver)[0];
 	    chomp $version;
 	    if($version =~ /^Version: *(\w+)/) {
@@ -63,9 +63,10 @@ print <<HEAD
  always point at the most recent successful build for a given player.
 <p>
  Since these builds are generated from actively developed source, at times
- they may be buggy or even unusable.
+ they may be buggy or completely broken.
 <p>
- Please note that this list includes builds we consider <i>unusable</i>.
+ Please note that this list includes builds that are not considered
+ mature or stable enough for daily builds.
 <p>
  We appreciate your feedback on any issues you may encounter.
 
