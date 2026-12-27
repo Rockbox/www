@@ -112,11 +112,11 @@ and <a href="/wiki/SonyNWA20">NW-A20</a> series.</li>
 <caption>Recent news</caption>
 <tr class='tabletop'><th>when</th><th>what</th></tr>
 
-<tr><td nowrap>2026-12-22</td><td>The hosted agptekrocker port has been deprecated in favor of the new agptekrockernative port.</td></tr>
+<tr><td nowrap>2026-12-27</td><td>The hosted hibyr1 port has been deprecated in favor of the newer hibyr1native port.</td></tr>
+<tr><td nowrap>2026-12-22</td><td>The hosted agptekrocker port has been deprecated in favor of the newer agptekrockernative port.</td></tr>
 <tr><td nowrap>2026-12-03</td><td>"unstable" ports to the iRiver E150 and Creative Zen Vision M 30GBs are now available.</td></tr>
 <tr><td nowrap>2026-11-15</td><td>Our gerrit, cgit, and bug tracker instances are now login-only due to repeated DoSing by bots.</td></tr>
 <tr><td nowrap>2026-10-16</td><td>An experiental port to the Sony PSP is now available!</td></tr>
-<tr><td nowrap>2026-08-14</td><td>An "unstable" port to the <a href="/wiki/HidizsPort">Hidizs AP80 PRO MAX</a> is now available!</td></tr>
 
 </table>
 <small><a href="history.html">Older news</a>
