@@ -6,15 +6,21 @@ require "rockbox.pm";
 my $basedir = "/home/rockbox/build";
 my %revs;
 
+my %usables;
+for my $x (usablebuilds()) {
+   $usables{$x} = 1;
+}
+
 sub buildtable {
     print "<p><table class='rockbox' cellpadding=\"0\"><tr valign=top>\n";
-    for my $m (usablebuilds()) {
+    for my $m (unusablebuilds()) {
         if( ($m =~ /source/ ) || -r "$basedir/data/rockbox-$m.zip") {
             my $pack="data/rockbox-$m.zip";
             my $name= $builds{$m}{name},
             my $version = "";
             my $rev="broken?";
 	    my @ver = `unzip -p data/rockbox-$m.zip .rockbox/rockbox-info.txt rockbox-info.txt`;
+	    my $unusable = exists($usables{$m}) ? "" : " (not recommended)";
 	    $version = (grep /^Version/, @ver)[0];
 	    chomp $version;
 	    if($version =~ /^Version: *(\w+)/) {
@@ -37,7 +43,7 @@ sub buildtable {
                my $f="data/rockbox-${m}htmlmanual.zip";
                $manual .= "<br/><a href=\"$f\">HTML Manual</a>";
             }
-            printf("<td align='center'><a href=\"$pack\" title=\"$name\"><img border=\"0\" src=\"//www.rockbox.org%s\" alt=\"$name\"><p>$name</a><br><small>$rev</small>$manual</td>\n",
+            printf("<td align='center'><a href=\"$pack\" title=\"$name\"><img border=\"0\" src=\"//www.rockbox.org%s\" alt=\"$name\"><p>$name</a><br><small>$rev$unusable</small>$manual</td>\n",
                    playerpic($m));
         }
         else {
@@ -59,7 +65,7 @@ print <<HEAD
  Since these builds are generated from actively developed source, at times
  they may be buggy or even unusable.
 <p>
- Please note that targets/builds we consider <i>unusable</i> are not included on this list.
+ Please note that this list includes builds we consider <i>unusable</i>.
 <p>
  We appreciate your feedback on any issues you may encounter.
 
