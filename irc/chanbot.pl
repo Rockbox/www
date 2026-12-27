@@ -98,8 +98,8 @@ sub get_gitrev {
     my $from = "";
     my $url = "";
 
-    my $summary = `git -C "$gitdir"  log -1 --format="%h <%aN> %s" $id`;
-    if ($summary =~ /(\S+) <(.*)> (.*)/) {
+    my $summary = `git -C "$gitdir"  log -1 --format="%h >>%aN<< %s" $id`;
+    if ($summary =~ /(\S+) >>(.*)<< (.*)/) {
        $title = $3;
        $from = $2;
        $url = "https://git.rockbox.org/cgit/rockbox.git/commit/?id=$1";
