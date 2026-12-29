@@ -2,8 +2,7 @@
 
 . ~/.bash_profile
 
-# current piper runs aren't parallelizable
-#export NUM_PARALLEL=4
+export NUM_PARALLEL=4
 
 cd /home/rockbox/rockbox_git_clone
 version=`git rev-parse --verify --short HEAD 2>/dev/null`
