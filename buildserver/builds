@@ -401,6 +401,8 @@ mipsel-gcc950,latex:1:st:xduoox3manual:xDuoo X3 - Manual:rockbox-manual.pdf:1484
 mipsel-gcc950,latex:1:st:xduoox3htmlmanual:xDuoo X3 - HTML Manual:rockbox-manual.zip:0:tools/configure --target=xduoox3 --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 mipsel-gcc950,latex:1:st:agptekrockernativemanual:Agptek Rocker - Manual:rockbox-manual.pdf:1551:tools/configure --target=agptekrockernative --type=n && make MAKEFLAGS= manual
 mipsel-gcc950,latex:1:st:agptekrockernativehtmlmanual:Agptek Rocker - HTML Manual:rockbox-manual.zip:0:tools/configure --target=agptekrockernative --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
+mipsel-gcc950,latex:1:st:hibyr1nativemanual:Hiby R1 - Manual:rockbox-manual.pdf:1659:tools/configure --target=hibyr1native --type=n && make MAKEFLAGS= manual
+mipsel-gcc950,latex:1:st:hibyr1manual:Hiby R1 - HTML Manual:rockbox-manual.zip:0:tools/configure --target=hibyr1native --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 mipsel-rb-gcc950,latex:1:st:agptekrockermanual:Agptek Rocker (Hosted) - Manual:rockbox-manual.pdf:1551:tools/configure --target=agptekrocker --type=n && make MAKEFLAGS= manual
 mipsel-rb-gcc950,latex:1:st:agptekrockerhtmlmanual:Agptek Rocker (Hosted) - HTML Manual:rockbox-manual.zip:0:tools/configure --target=agptekrocker --type=n && make MAKEFLAGS= manual-zip|grep -v 'TeX4ht warning.*[n]ot found'
 funkey-sdk,latex:1:st:rgnanomanual:Anbernic RG Nano - Manual :rockbox-manual.pdf:1698:tools/configure --target=rgnano --type=n && make MAKEFLAGS= manual
