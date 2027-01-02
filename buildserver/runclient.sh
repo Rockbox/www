@@ -20,6 +20,7 @@ do
     ####### Hosted
     # mipsel-rb-gcc950       : linux based MIPS players, eg Agptek Rocker (Benjie T6)
     # arm-rb-gcc950          : linux based ARM players, eg Samsung YP-R0/YP-R1
+    # armhf-rb-gcc950        : linux based ARM players with hard floating point, eg Miyoo Mini
 
     ####### Special
     # sdl2 : Non-crosscompiled targets. Simulators, application, checkwps, database tool, ...

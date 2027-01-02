@@ -20,7 +20,7 @@ my $perlfile = "rbclient.pl";
 # Increment this to have the buildmaster auto-update the cluster.
 # Remember to get someone to increment the corresponding value in
 # rbmaster.conf on the server!
-my $revision = 102;
+my $revision = 103;
 my $agent = "rbclient/$revision";
 my $cwd = `pwd`;
 chomp $cwd;
@@ -37,6 +37,7 @@ sub tprint {
     my %compilers = (
 	# Hosted targets
         "arm-rb-gcc950" => { "arm-rockbox-linux-gnueabi-gcc --version", "9.5.0" },
+        "armhf-rb-gcc950" => { "arm-rockbox-linux-gnueabihf-gcc --version", "9.5.0" },
         "mipsel-rb-gcc950" => { "mipsel-rockbox-linux-gnu-gcc --version", "9.5.0" },
         "android-ndk10" => { "cat $ENV{ANDROID_NDK_PATH}/RELEASE.TXT", "r10" },
         "android-ndk10sdk19" => { "cat $ENV{ANDROID_NDK_PATH}/RELEASE.TXT" => "r10",
