@@ -274,6 +274,8 @@ arm-rb-gcc950:1:mt:sonynwza10:Sony NWZ-A10:rockbox.zip:76137:tools/configure --t
 arm-rb-gcc950:1:mt:sonynwa20:Sony NW-A20:rockbox.zip:76069:tools/configure --target=sonynwa20 --type=n && make zip
 arm-rb-gcc950:1:mt:sonynwza860:Sony NWZ-A860:rockbox.zip:28742:tools/configure --target=sonynwza860 --type=n && make zip
 arm-rb-gcc950:1:mt:sonynwzs750:Sony NWZ-S750:rockbox.zip:75979:tools/configure --target=sonynwzs750 --type=n && make zip
+armhf-rb-gcc950:1:mt:miyoomini:Miyoo Mini:rockbox.zip:113573:tools/configure --target=miyoomini --type=n && make zip
+
 ####
 # ARM hosted bootloaders
 arm-rb-gcc950:0:mt:sonynwze350boot:Sony NWZ-E350 - Boot:bootloader-nwze350.sony:1441:tools/configure --target=sonynwze350 --type=b && make
@@ -503,6 +505,7 @@ sdl2:0:mt:fiiom3kwps:FiiO M3K - Checkwps:checkwps.fiiom3k:257:tools/configure --
 sdl2:0:mt:hibyr1nativewps:Hiby R1 - Checkwps:checkwps.hibyr1native:258:tools/configure --target=hibyr1native --type=c && make
 sdl2:0:mt:shanlingq1wps:Shanling Q1 - Checkwps:checkwps.shanlingq1:258:tools/configure --target=shanlingq1 --type=c && make
 sdl2,funkey-sdk:0:mt:rgnanowps:Anbernic RG Nano - Checkwps:checkwps.rgnano:278:tools/configure --target=rgnano --type=c && make
+sdl2:0:mt:miyoominiwps:Miyoo Mini - Checkwps:checkwps.miyoomini:278:tools/configure --target=miyoomini --type=c && make
 ###
 # Database targets
 sdl2:0:mt:iriverh300db:iriver H300 - Database:database.iriverh300:875:tools/configure --target=iriverh300 --type=d && make
